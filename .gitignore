@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+exercises.db
+.streamlit/
+.DS_Store
